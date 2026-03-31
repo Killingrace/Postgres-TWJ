@@ -9,7 +9,7 @@ class Settings(BaseSettings):
     DB_NAME: str = "db_name"
     DB_USER: str = "db_user"
     DB_HOST: str = "db_host"
-    DB_PORT: int = 8080
+    DB_PORT: int = 0000
     DB_PASSWORD: str = "db_password"
     PRIV_KEY: Path
     PUB_KEY: Path 

@@ -1,5 +1,4 @@
 from typing import AsyncGenerator, Annotated
-from contextlib import asynccontextmanager
 from fastapi import Depends
 from sqlalchemy.ext.asyncio import async_sessionmaker, create_async_engine, AsyncSession
 from app.core.config import settings

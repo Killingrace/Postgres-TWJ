@@ -2,7 +2,7 @@ from sqlalchemy import select
 from .base_repo import BaseRepository
 from app.core.security.hash_helper import HashHelper
 from app.db.models.user import UserORM
-from app.db.schemas.user import UserCreate, UserOutput
+from app.db.schemas.user import UserCreate
 
 
 class UserRepository(BaseRepository):

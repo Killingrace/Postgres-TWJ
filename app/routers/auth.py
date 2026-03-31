@@ -19,7 +19,7 @@ async def login(user: UserLogin, db: DataBase, response: Response):
         key=settings.COOKIE_NAME,
         value=result.refresh_token,
         httponly=True,
-        secure=False, # change after
+        secure=False,
         samesite="lax",
         max_age=settings.REFRESH_TOKEN_EXP
     )
@@ -27,5 +27,3 @@ async def login(user: UserLogin, db: DataBase, response: Response):
         "token_type": "Bearer",
         "token": result.access_token
     }
-
-
